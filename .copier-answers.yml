@@ -1,0 +1,16 @@
+# Changes here will be overwritten by Copier
+_commit: v2.2.0
+_src_path: gh:lincc-frameworks/python-project-template
+author_email: thomas.loredo@cornell.edu
+author_name: Thomas Loredo
+custom_install: retrofit
+include_docs: true
+include_notebooks: true
+package_name: inference
+project_description: Python modules for statistical inference, including the Parametric
+    Inference Engine (PIE)
+project_license: BSD
+project_name: inference
+project_organization: tloredo
+python_versions:
+- '3.12'
