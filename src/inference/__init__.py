@@ -1,4 +1,16 @@
-from ._version import __version__
-from .example_module import greetings, meaning
+"""
+inference:  A Python package for statistical inference
+"""
 
-__all__ = ["greetings", "meaning", "__version__"]
+# from . import count
+# from . import deriv
+# from . import grid
+# from . import integrate
+# from . import pie
+
+__version__ = '0.3'
+
+# __all__ = ['pie', 'gauss', 'count', 'grid', 'drxn', 'montecarlo', 'integrate',
+#            'deriv', 'signals', 'utils']
+
+# __all__ = ['count', 'derivs', 'grid', 'integrate', 'pie']
